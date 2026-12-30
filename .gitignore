@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+chest_xray_dataset*/
+wandb/
+*.pt
+*.pth
